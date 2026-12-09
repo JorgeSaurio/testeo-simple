@@ -1,6 +1,13 @@
+:root {
+    --background-color: #0f172a;
+    --card-color: #1e293b;
+    --text-color: #f8fafc;
+    --accent-color: #38bdf8;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: var(--background-color);
     margin: 0;
     padding: 0;
     display: flex;
@@ -10,7 +17,7 @@ body {
 }
 
 .container {
-    background-color: #fff;
+    background-color: var(--card-color);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -19,8 +26,8 @@ body {
     width: 100%;
 }
 
-h1 {
-    color: #333;
+h1, h2 {
+    color: var(--text-color);
 }
 
 ul {
@@ -30,7 +37,7 @@ ul {
 
 ul li {
     margin: 10px 0;
-    color: #555;
+    color: var(--text-color);
 }
 
 form {
@@ -40,25 +47,28 @@ form {
 
 label {
     margin-top: 10px;
-    color: #333;
+    color: var(--text-color);
 }
 
 input, textarea {
     padding: 10px;
     margin-top: 5px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--text-color);
     border-radius: 4px;
     width: 100%;
+    background-color: var(--background-color);
+    color: var(--text-color);
 }
 
 input[type="submit"] {
-    background-color: #007BFF;
-    color: #fff;
+    background-color: var(--accent-color);
+    color: var(--text-color);
     border: none;
     cursor: pointer;
     margin-top: 20px;
+    border-radius: 4px;
 }
 
 input[type="submit"]:hover {
-    background-color: #0056b3;
+    background-color: #2962ff;
 }
