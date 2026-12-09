@@ -96,3 +96,26 @@ input[type="submit"]:hover {
 .service-grid article p {
     color: var(--text-color);
 }
+
+form input, form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--text-color);
+    border-radius: 4px;
+    width: 100%;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+form input[type="submit"] {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #2962ff;
+}
