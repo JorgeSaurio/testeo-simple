@@ -3,52 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Servicios</title>
+    <title>Consultoría & Servicios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="wrapper header-inner">
+            <a href="#" class="brand">ESTUDIO<span>.</span></a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <main>
-        <section id="servicios">
-            <h1>Servicios</h1>
+
+    <main class="wrapper">
+        <section class="intro">
+            <p class="eyebrow">00 — Práctica</p>
+            <h1>Soluciones técnicas diseñadas para durar, no para impresionar cinco minutos.</h1>
+        </section>
+
+        <section id="servicios" class="section-block">
+            <div class="section-header">
+                <span class="eyebrow">01 — Capacidades</span>
+                <h2>Servicios</h2>
+            </div>
             <div class="service-grid">
-                <article>
-                    <h2>Servicio 1</h2>
-                    <p>Descripción breve del servicio 1.</p>
+                <article class="service-item">
+                    <span class="service-num">I.</span>
+                    <h3>Arquitectura y Procesos</h3>
+                    <p>Diagnóstico operativo, modelado de flujos críticos y eliminación de cuellos de botella.</p>
                 </article>
-                <article>
-                    <h2>Servicio 2</h2>
-                    <p>Descripción breve del servicio 2.</p>
+                <article class="service-item">
+                    <span class="service-num">II.</span>
+                    <h3>Desarrollo a Medida</h3>
+                    <p>Sistemas internos robustos, automatización de datos y reemplazo de planillas frágiles.</p>
                 </article>
-                <article>
-                    <h2>Servicio 3</h2>
-                    <p>Descripción breve del servicio 3.</p>
+                <article class="service-item">
+                    <span class="service-num">III.</span>
+                    <h3>Auditoría y Control</h3>
+                    <p>Revisión de infraestructura, integridad de bases de datos y continuidad operacional.</p>
                 </article>
             </div>
         </section>
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <form action="#" method="post">
-                <label for="name">Nombre:</label>
-                <input type="text" id="name" name="name" required><br><br>
-                <label for="email">Correo:</label>
-                <input type="email" id="email" name="email" required><br><br>
-                <label for="message">Mensaje:</label>
-                <textarea id="message" name="message" required></textarea><br><br>
-                <input type="submit" value="Enviar">
+
+        <section id="contacto" class="section-block contact-layout">
+            <div class="section-header">
+                <span class="eyebrow">02 — Iniciar conversación</span>
+                <h2>Contacto</h2>
+                <p class="section-desc">Describe brevemente el problema o alcance. Respuesta directa en menos de 24 horas hábiles.</p>
+            </div>
+
+            <form id="contact-form" novalidate>
+                <div class="field">
+                    <label for="name">Nombre completo</label>
+                    <input type="text" id="name" name="name" placeholder="Ej. Camila Valdés" required>
+                </div>
+                <div class="field">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="camila@empresa.cl" required>
+                </div>
+                <div class="field">
+                    <label for="message">Contexto del proyecto</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Qué necesitas resolver y en qué plazos..." required></textarea>
+                </div>
+                <div class="form-footer">
+                    <button type="submit">Enviar consulta</button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                </div>
             </form>
         </section>
     </main>
-    <footer>
-        <p>&copy; 2023 Servicios. Todos los derechos reservados.</p>
+
+    <footer class="site-footer">
+        <div class="wrapper footer-inner">
+            <span>&copy; 2026 Estudio. Todos los derechos reservados.</span>
+            <span>Santiago, Chile</span>
+        </div>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
