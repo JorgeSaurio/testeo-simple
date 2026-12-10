@@ -445,3 +445,44 @@ button[type="submit"]:hover {
     .header-controls { gap: 1rem; }
     nav ul { gap: 1rem; }
 }
+/* Vista de error 404 */
+.error-view {
+    min-height: calc(100vh - 10rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem 1.5rem;
+}
+
+.error-view h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2.2rem, 4.8vw, 3.6rem);
+    line-height: 1.1;
+    margin: 0 0 1rem;
+    max-width: 20ch;
+}
+
+.error-actions {
+    margin-top: 2rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--ink);
+    color: var(--bg);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    padding: 0.9rem 1.75rem;
+    border: 1px solid var(--ink);
+    border-radius: 2px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #121211;
+}

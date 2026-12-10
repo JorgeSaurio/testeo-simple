@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jorgesaurio.github.io/testeo-simple/sitemap.xml

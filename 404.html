@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark" data-font="normal">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Página no encontrada | Estudio</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <script>
+        (function() {
+            const t = localStorage.getItem('pref-theme') || 'dark';
+            const f = localStorage.getItem('pref-font') || 'normal';
+            const m = localStorage.getItem('pref-motion');
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.setAttribute('data-font', f);
+            if (m === 'true') document.documentElement.setAttribute('data-reduced-motion', 'true');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <div class="wrapper header-inner">
+            <a href="./index.html" class="brand">ESTUDIO<span>.</span></a>
+            
+            <div class="header-controls">
+                <nav aria-label="Navegación principal">
+                    <ul>
+                        <li><a href="./index.html#servicios">Servicios</a></li>
+                        <li><a href="./index.html#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <button type="button" id="a11y-toggle" class="a11y-trigger" aria-expanded="false" aria-controls="a11y-panel">
+                    Preferencias
+                </button>
+            </div>
+        </div>
+
+        <div id="a11y-panel" class="a11y-panel" hidden>
+            <div class="wrapper a11y-grid">
+                <div class="a11y-group">
+                    <span class="a11y-label">Apariencia</span>
+                    <div class="btn-group" role="group" aria-label="Seleccionar tema de color">
+                        <button type="button" data-set-theme="dark" aria-pressed="true">Oscuro</button>
+                        <button type="button" data-set-theme="light" aria-pressed="false">Claro</button>
+                        <button type="button" data-set-theme="contrast" aria-pressed="false">Alto contraste</button>
+                    </div>
+                </div>
+
+                <div class="a11y-group">
+                    <span class="a11y-label">Tamaño de lectura</span>
+                    <div class="btn-group" role="group" aria-label="Ajustar tamaño de texto">
+                        <button type="button" data-set-font="normal" aria-pressed="true">100%</button>
+                        <button type="button" data-set-font="large" aria-pressed="false">115%</button>
+                        <button type="button" data-set-font="xlarge" aria-pressed="false">130%</button>
+                    </div>
+                </div>
+
+                <div class="a11y-group">
+                    <span class="a11y-label">Movimiento</span>
+                    <button type="button" id="motion-toggle" class="single-toggle" aria-pressed="false">
+                        Reducir animaciones
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="wrapper error-view" tabindex="-1">
+        <p class="eyebrow">Error 404</p>
+        <h1>La ruta solicitada no existe o fue trasladada.</h1>
+        <p class="section-desc">Verifica la dirección ingresada o regresa al inicio para revisar los servicios disponibles.</p>
+        <div class="error-actions">
+            <a href="./index.html" class="btn-primary">Volver al inicio</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrapper footer-inner">
+            <span>&copy; 2026 Estudio. Todos los derechos reservados.</span>
+            <span>Santiago, Chile</span>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
